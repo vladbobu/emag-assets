@@ -112,5 +112,16 @@
   ],
   "cover": "HLV/img/G1-HLV140-imaginea-principala-cadou.r2.jpg",
   "updated": "27.11.2026"
+ },
+ "PTP": {
+  "name": "Tabel Periodic Mare in Limba Romana",
+  "sizes": [
+   "110×70 cm"
+  ],
+  "prices": [
+   149
+  ],
+  "cover": "PTP/img/G1-imaginea-principala-plansa-p.r1.jpg",
+  "updated": "08.12.2026"
  }
 }
