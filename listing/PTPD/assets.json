@@ -2,40 +2,40 @@
  "_info": "slot -> published file; files are never overwritten",
  "slots": {
   "G1": {
-   "file": "img/G1-imaginea-principala-plansa-p.r1.jpg",
-   "src": "galerie-v3/patrat/01-principala-v2.jpg",
-   "hash": "b56a512e3f9fb084",
-   "rev": 1
+   "file": "img/G1-imaginea-principala-adolesce.r2.jpg",
+   "src": "galerie-v3/patrat/01-principala-v3I.jpg",
+   "hash": "7c2326751d381232",
+   "rev": 2
   },
   "G2": {
-   "file": "img/G2-de-6-ori-mai-mare-decat-o-pl.r1.jpg",
-   "src": "galerie-v3/patrat/09-marime-v3.jpg",
-   "hash": "4aecaceacd1d461a",
-   "rev": 1
+   "file": "img/G2-toata-plansa-in-detaliu.r2.jpg",
+   "src": "galerie-v3/patrat/13-plansa-intreaga-v1.jpg",
+   "hash": "0ce65904dd74c31c",
+   "rev": 2
   },
   "G3": {
-   "file": "img/G3-deasupra-biroului-de-elev-sa.r1.jpg",
-   "src": "galerie-v3/patrat/10-birou-v1-text.jpg",
-   "hash": "693700b2f99c5191",
-   "rev": 1
+   "file": "img/G3-de-6-ori-mai-mare-decat-o-pl.r2.jpg",
+   "src": "galerie-v3/patrat/09-marime-v3.jpg",
+   "hash": "4aecaceacd1d461a",
+   "rev": 2
   },
   "G4": {
-   "file": "img/G4-118-elemente-toate-in-limba-.r1.jpg",
-   "src": "galerie-v3/patrat/04-limba-romana-v4.jpg",
-   "hash": "57f77ab62cefb457",
-   "rev": 1
+   "file": "img/G4-deasupra-biroului-de-elev-sa.r2.jpg",
+   "src": "galerie-v3/patrat/10-birou-v2-text.jpg",
+   "hash": "bcf5ba1e2407f6e4",
+   "rev": 2
   },
   "G5": {
-   "file": "img/G5-cum-se-citeste-o-casuta.r1.jpg",
-   "src": "galerie-v3/patrat/11-cum-se-citeste-v3.jpg",
-   "hash": "f4bf3c48e7477497",
-   "rev": 1
+   "file": "img/G5-118-elemente-toate-in-limba-.r2.jpg",
+   "src": "galerie-v3/patrat/04-limba-romana-v4.jpg",
+   "hash": "57f77ab62cefb457",
+   "rev": 2
   },
   "G6": {
-   "file": "img/G6-10-culori-pe-categorii.r1.jpg",
-   "src": "galerie-v3/patrat/12-culori-v2.jpg",
-   "hash": "4d1bcb3b03173349",
-   "rev": 1
+   "file": "img/G6-cum-se-citeste-o-casuta.r2.jpg",
+   "src": "galerie-v3/patrat/11-cum-se-citeste-v3.jpg",
+   "hash": "f4bf3c48e7477497",
+   "rev": 2
   },
   "A1": {
    "file": "img/A1-04-limba-romana.r1.jpg",
@@ -65,6 +65,36 @@
    "file": "img/A5-09-marime.r1.jpg",
    "src": "galerie-v3/09-marime-v3.jpg",
    "hash": "49104f205bdc2473",
+   "rev": 1
+  },
+  "G7": {
+   "file": "img/G7-10-culori-pe-categorii.r1.jpg",
+   "src": "galerie-v3/patrat/12-culori-v2.jpg",
+   "hash": "4d1bcb3b03173349",
+   "rev": 1
+  },
+  "G8": {
+   "file": "img/G8-plansa-pentru-clasa-laborato.r1.jpg",
+   "src": "galerie-v3/patrat/03-clasa-v2-text.jpg",
+   "hash": "aa5d9d3f44428ee9",
+   "rev": 1
+  },
+  "G9": {
+   "file": "img/G9-material-rezistent-nu-hartie.r1.jpg",
+   "src": "galerie-v3/patrat/07-material-v2.jpg",
+   "hash": "e16c0f282b50bd52",
+   "rev": 1
+  },
+  "G10": {
+   "file": "img/G10-livrata-rulata-in-cutie-cu-e.r1.jpg",
+   "src": "galerie-v3/patrat/06-cutie-PTP110-D-v3B.jpg",
+   "hash": "661faf174a9adfa9",
+   "rev": 1
+  },
+  "G11": {
+   "file": "img/G11-se-monteaza-cum-vrei.r1.jpg",
+   "src": "galerie-v3/patrat/08-montaj-v1.jpg",
+   "hash": "d79e1c4dfa139293",
    "rev": 1
   }
  }
