@@ -8,16 +8,16 @@
    "rev": 3
   },
   "G2": {
-   "file": "img/G2-toata-plansa-in-detaliu.r3.jpg",
+   "file": "img/G2-de-6-ori-mai-mare-decat-o-pl.r4.jpg",
+   "src": "galerie-v3/patrat/09-marime-v3.jpg",
+   "hash": "ce4c45176c6d8d85",
+   "rev": 4
+  },
+  "G3": {
+   "file": "img/G3-toata-plansa-in-detaliu.r3.jpg",
    "src": "galerie-v3/patrat/13-plansa-intreaga-v1.jpg",
    "hash": "9cf2ca64f435b030",
    "rev": 3
-  },
-  "G3": {
-   "file": "img/G3-de-6-ori-mai-mare-decat-o-pl.r2.jpg",
-   "src": "galerie-v3/patrat/09-marime-v3.jpg",
-   "hash": "ce4c45176c6d8d85",
-   "rev": 2
   },
   "G4": {
    "file": "img/G4-deasupra-biroului-de-elev-sa.r3.jpg",
@@ -68,33 +68,63 @@
    "rev": 1
   },
   "G7": {
-   "file": "img/G7-10-culori-pe-categorii.r1.jpg",
-   "src": "galerie-v3/patrat/12-culori-v2.jpg",
-   "hash": "ee2c5071b2676985",
-   "rev": 1
-  },
-  "G8": {
-   "file": "img/G8-plansa-pentru-clasa-laborato.r1.jpg",
+   "file": "img/G7-plansa-pentru-clasa-laborato.r2.jpg",
    "src": "galerie-v3/patrat/03-clasa-v2-text.jpg",
    "hash": "52058d60dfe131cb",
-   "rev": 1
+   "rev": 2
   },
-  "G9": {
-   "file": "img/G9-material-rezistent-nu-hartie.r1.jpg",
+  "G8": {
+   "file": "img/G8-material-rezistent-nu-hartie.r2.jpg",
    "src": "galerie-v3/patrat/07-material-v2.jpg",
    "hash": "e16c0f282b50bd52",
-   "rev": 1
+   "rev": 2
   },
-  "G10": {
-   "file": "img/G10-livrata-rulata-in-cutie-cu-e.r1.jpg",
+  "G9": {
+   "file": "img/G9-livrata-rulata-in-cutie-cu-e.r2.jpg",
    "src": "galerie-v3/patrat/06-cutie-PTP110-v3B.jpg",
    "hash": "e714fbd1fb4ac4b2",
-   "rev": 1
+   "rev": 2
   },
-  "G11": {
-   "file": "img/G11-se-monteaza-cum-vrei.r1.jpg",
+  "G10": {
+   "file": "img/G10-se-monteaza-cum-vrei.r2.jpg",
    "src": "galerie-v3/patrat/08-montaj-v1.jpg",
    "hash": "22fdea90a63d04fc",
+   "rev": 2
+  },
+  "G11": {
+   "file": "img/G11-10-culori-pe-categorii.r2.jpg",
+   "src": "galerie-v3/patrat/12-culori-v2.jpg",
+   "hash": "ee2c5071b2676985",
+   "rev": 2
+  },
+  "A6": {
+   "file": "img/A6-ptp110.r1.jpg",
+   "src": "referinte/PTP110-v1.0-web.jpg",
+   "hash": "0ab985612638fa0c",
+   "rev": 1
+  },
+  "A7": {
+   "file": "img/A7-03-clasa.r1.jpg",
+   "src": "galerie-v3/03-clasa-v2-text.jpg",
+   "hash": "7791e871eb4fe2eb",
+   "rev": 1
+  },
+  "A8": {
+   "file": "img/A8-07-material.r1.jpg",
+   "src": "galerie-v3/07-material-v2.jpg",
+   "hash": "b1f57ea85d32a42e",
+   "rev": 1
+  },
+  "A9": {
+   "file": "img/A9-08-montaj.r1.jpg",
+   "src": "galerie-v3/08-montaj-v1.jpg",
+   "hash": "047421822a68955d",
+   "rev": 1
+  },
+  "A10": {
+   "file": "img/A10-06-cutie-ptp110.r1.jpg",
+   "src": "galerie-v3/06-cutie-PTP110-v3B.jpg",
+   "hash": "b1cacf1748da0f2a",
    "rev": 1
   }
  }
