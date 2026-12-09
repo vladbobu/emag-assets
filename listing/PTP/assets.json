@@ -2,28 +2,28 @@
  "_info": "slot -> published file; files are never overwritten",
  "slots": {
   "G1": {
-   "file": "img/G1-imaginea-principala-adolesce.r3.jpg",
-   "src": "galerie-v3/patrat/01-principala-v3I.jpg",
-   "hash": "f4dae96ce7148441",
-   "rev": 3
-  },
-  "G2": {
-   "file": "img/G2-de-6-ori-mai-mare-decat-o-pl.r4.jpg",
-   "src": "galerie-v3/patrat/09-marime-v3.jpg",
-   "hash": "ce4c45176c6d8d85",
+   "file": "img/G1-imaginea-principala-adolesce.r4.jpg",
+   "src": "galerie-v3/patrat/01-principala-v4.jpg",
+   "hash": "deade049f9b08f5a",
    "rev": 4
   },
+  "G2": {
+   "file": "img/G2-de-6-ori-mai-mare-decat-o-pl.r5.jpg",
+   "src": "galerie-v3/patrat/09-marime-v4.jpg",
+   "hash": "f9e6e6f1f955d856",
+   "rev": 5
+  },
   "G3": {
-   "file": "img/G3-toata-plansa-in-detaliu.r3.jpg",
-   "src": "galerie-v3/patrat/13-plansa-intreaga-v1.jpg",
-   "hash": "9cf2ca64f435b030",
-   "rev": 3
+   "file": "img/G3-toata-plansa-in-detaliu.r4.jpg",
+   "src": "galerie-v3/patrat/13-plansa-intreaga-v2.jpg",
+   "hash": "121559423a8b5d2c",
+   "rev": 4
   },
   "G4": {
-   "file": "img/G4-deasupra-biroului-de-elev-sa.r3.jpg",
-   "src": "galerie-v3/patrat/10-birou-v2-text.jpg",
-   "hash": "374d259dfd53e16b",
-   "rev": 3
+   "file": "img/G4-deasupra-biroului-de-elev-sa.r4.jpg",
+   "src": "galerie-v3/patrat/10-birou-v3-text.jpg",
+   "hash": "2e721e31b9f80fd0",
+   "rev": 4
   },
   "G5": {
    "file": "img/G5-118-elemente-toate-in-limba-.r3.jpg",
@@ -56,22 +56,22 @@
    "rev": 1
   },
   "A4": {
-   "file": "img/A4-10-birou.r2.jpg",
-   "src": "galerie-v3/10-birou-v2-text.jpg",
-   "hash": "ed70c764c72ce437",
-   "rev": 2
+   "file": "img/A4-10-birou.r3.jpg",
+   "src": "galerie-v3/10-birou-v3-text.jpg",
+   "hash": "14bc4b5cd5ae0457",
+   "rev": 3
   },
   "A5": {
-   "file": "img/A5-09-marime.r1.jpg",
-   "src": "galerie-v3/09-marime-v3.jpg",
-   "hash": "9ffb204e754a9c7f",
-   "rev": 1
+   "file": "img/A5-09-marime.r2.jpg",
+   "src": "galerie-v3/09-marime-v4.jpg",
+   "hash": "6aecff5b422da4a2",
+   "rev": 2
   },
   "G7": {
-   "file": "img/G7-plansa-pentru-clasa-laborato.r2.jpg",
-   "src": "galerie-v3/patrat/03-clasa-v2-text.jpg",
-   "hash": "52058d60dfe131cb",
-   "rev": 2
+   "file": "img/G7-plansa-pentru-clasa-laborato.r3.jpg",
+   "src": "galerie-v3/patrat/03-clasa-v3-text.jpg",
+   "hash": "f5627e120a82dbd2",
+   "rev": 3
   },
   "G8": {
    "file": "img/G8-material-rezistent-nu-hartie.r2.jpg",
@@ -80,16 +80,16 @@
    "rev": 2
   },
   "G9": {
-   "file": "img/G9-livrata-rulata-in-cutie-cu-e.r2.jpg",
-   "src": "galerie-v3/patrat/06-cutie-PTP110-v3B.jpg",
-   "hash": "e714fbd1fb4ac4b2",
-   "rev": 2
+   "file": "img/G9-livrata-rulata-in-cutie-cu-e.r3.jpg",
+   "src": "galerie-v3/patrat/06-cutie-PTP110-v4.jpg",
+   "hash": "ef06454c4e73d095",
+   "rev": 3
   },
   "G10": {
-   "file": "img/G10-se-monteaza-cum-vrei.r2.jpg",
-   "src": "galerie-v3/patrat/08-montaj-v1.jpg",
-   "hash": "22fdea90a63d04fc",
-   "rev": 2
+   "file": "img/G10-se-monteaza-cum-vrei.r3.jpg",
+   "src": "galerie-v3/patrat/08-montaj-v2.jpg",
+   "hash": "4a206e8fb66288cf",
+   "rev": 3
   },
   "G11": {
    "file": "img/G11-10-culori-pe-categorii.r2.jpg",
@@ -98,16 +98,16 @@
    "rev": 2
   },
   "A6": {
-   "file": "img/A6-ptp110.r1.jpg",
-   "src": "referinte/PTP110-v1.0-web.jpg",
-   "hash": "0ab985612638fa0c",
-   "rev": 1
+   "file": "img/A6-ptp110.r2.jpg",
+   "src": "referinte/PTP110-v1.1-web.jpg",
+   "hash": "74134e23e580f603",
+   "rev": 2
   },
   "A7": {
-   "file": "img/A7-03-clasa.r1.jpg",
-   "src": "galerie-v3/03-clasa-v2-text.jpg",
-   "hash": "7791e871eb4fe2eb",
-   "rev": 1
+   "file": "img/A7-03-clasa.r2.jpg",
+   "src": "galerie-v3/03-clasa-v3-text.jpg",
+   "hash": "b4f79866c8643249",
+   "rev": 2
   },
   "A8": {
    "file": "img/A8-07-material.r1.jpg",
@@ -116,16 +116,16 @@
    "rev": 1
   },
   "A9": {
-   "file": "img/A9-08-montaj.r1.jpg",
-   "src": "galerie-v3/08-montaj-v1.jpg",
-   "hash": "047421822a68955d",
-   "rev": 1
+   "file": "img/A9-08-montaj.r2.jpg",
+   "src": "galerie-v3/08-montaj-v2.jpg",
+   "hash": "a9a636dc4acd2fbe",
+   "rev": 2
   },
   "A10": {
-   "file": "img/A10-06-cutie-ptp110.r1.jpg",
-   "src": "galerie-v3/06-cutie-PTP110-v3B.jpg",
-   "hash": "b1cacf1748da0f2a",
-   "rev": 1
+   "file": "img/A10-06-cutie-ptp110.r2.jpg",
+   "src": "galerie-v3/06-cutie-PTP110-v4.jpg",
+   "hash": "4dea96e27533d120",
+   "rev": 2
   }
  }
 }
