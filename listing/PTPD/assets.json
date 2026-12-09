@@ -1,0 +1,71 @@
+{
+ "_info": "slot -> published file; files are never overwritten",
+ "slots": {
+  "G1": {
+   "file": "img/G1-imaginea-principala-plansa-p.r1.jpg",
+   "src": "galerie-v3/patrat/01-principala-v2.jpg",
+   "hash": "b56a512e3f9fb084",
+   "rev": 1
+  },
+  "G2": {
+   "file": "img/G2-de-6-ori-mai-mare-decat-o-pl.r1.jpg",
+   "src": "galerie-v3/patrat/09-marime-v3.jpg",
+   "hash": "4aecaceacd1d461a",
+   "rev": 1
+  },
+  "G3": {
+   "file": "img/G3-deasupra-biroului-de-elev-sa.r1.jpg",
+   "src": "galerie-v3/patrat/10-birou-v1-text.jpg",
+   "hash": "693700b2f99c5191",
+   "rev": 1
+  },
+  "G4": {
+   "file": "img/G4-118-elemente-toate-in-limba-.r1.jpg",
+   "src": "galerie-v3/patrat/04-limba-romana-v4.jpg",
+   "hash": "57f77ab62cefb457",
+   "rev": 1
+  },
+  "G5": {
+   "file": "img/G5-cum-se-citeste-o-casuta.r1.jpg",
+   "src": "galerie-v3/patrat/11-cum-se-citeste-v3.jpg",
+   "hash": "f4bf3c48e7477497",
+   "rev": 1
+  },
+  "G6": {
+   "file": "img/G6-10-culori-pe-categorii.r1.jpg",
+   "src": "galerie-v3/patrat/12-culori-v2.jpg",
+   "hash": "4d1bcb3b03173349",
+   "rev": 1
+  },
+  "A1": {
+   "file": "img/A1-04-limba-romana.r1.jpg",
+   "src": "galerie-v3/04-limba-romana-v4.jpg",
+   "hash": "5a6b4ff97c42cbb9",
+   "rev": 1
+  },
+  "A2": {
+   "file": "img/A2-11-cum-se-citeste.r1.jpg",
+   "src": "galerie-v3/11-cum-se-citeste-v3.jpg",
+   "hash": "c3cda559c9cac930",
+   "rev": 1
+  },
+  "A3": {
+   "file": "img/A3-12-culori.r1.jpg",
+   "src": "galerie-v3/12-culori-v2.jpg",
+   "hash": "41676604b385c2d8",
+   "rev": 1
+  },
+  "A4": {
+   "file": "img/A4-10-birou.r1.jpg",
+   "src": "galerie-v3/10-birou-v1-text.jpg",
+   "hash": "106b69bf0d72ae6c",
+   "rev": 1
+  },
+  "A5": {
+   "file": "img/A5-09-marime.r1.jpg",
+   "src": "galerie-v3/09-marime-v3.jpg",
+   "hash": "49104f205bdc2473",
+   "rev": 1
+  }
+ }
+}

@@ -123,5 +123,16 @@
   ],
   "cover": "PTP/img/G1-imaginea-principala-plansa-p.r2.jpg",
   "updated": "08.12.2026"
+ },
+ "PTPD": {
+  "name": "Tabel Periodic Mare in Limba Romana",
+  "sizes": [
+   "110×70 cm"
+  ],
+  "prices": [
+   149
+  ],
+  "cover": "PTPD/img/G1-imaginea-principala-plansa-p.r1.jpg",
+  "updated": "09.12.2026"
  }
 }
