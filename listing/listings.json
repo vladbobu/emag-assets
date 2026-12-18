@@ -56,7 +56,7 @@
   "updated": "27.11.2026"
  },
  "HRF": {
-  "name": "Harta Fizica a Romaniei",
+  "name": "Harta Fizica a Romaniei cu Judete",
   "sizes": [
    "110×70 cm",
    "150×100 cm"
@@ -65,8 +65,8 @@
    129,
    199
   ],
-  "cover": "HRF/img/G1-HRF110-imaginea-principala-cadou.r2.jpg",
-  "updated": "27.11.2026"
+  "cover": "HRF/img/G1-HRF110-imaginea-principala-cadou.r3.jpg",
+  "updated": "18.12.2026"
  },
  "HLPEN": {
   "name": "Harta Politica a Lumii cu Tari · în engleză",

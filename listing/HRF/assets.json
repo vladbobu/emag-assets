@@ -2,28 +2,28 @@
  "_info": "slot -> published file; files are never overwritten",
  "slots": {
   "G2": {
-   "file": "img/G2-toate-judetele-si-relieful.r4.jpg",
-   "src": "galerie-v3/patrat/04-judete-v1.jpg",
-   "hash": "91f60d7da9a0767b",
-   "rev": 4
+   "file": "img/G2-toate-judetele-si-relieful.r5.jpg",
+   "src": "galerie-v3/patrat/04-judete-v2.jpg",
+   "hash": "c78b6f323bdd7856",
+   "rev": 5
   },
   "G3": {
-   "file": "img/G3-birou.r5.jpg",
-   "src": "galerie-v3/patrat/10-birou-text.jpg",
-   "hash": "e36f15ecd8cbcdab",
-   "rev": 5
+   "file": "img/G3-birou.r6.jpg",
+   "src": "galerie-v3/patrat/10-birou-text-v2.jpg",
+   "hash": "d245dbed6405b5ee",
+   "rev": 6
   },
   "G4": {
-   "file": "img/G4-sala-de-clasa.r5.jpg",
-   "src": "galerie-v3/patrat/03-clasa-text.jpg",
-   "hash": "e1e586befa54f9ce",
-   "rev": 5
+   "file": "img/G4-sala-de-clasa.r6.jpg",
+   "src": "galerie-v3/patrat/03-clasa-text-v2.jpg",
+   "hash": "e19496b0e6ede681",
+   "rev": 6
   },
   "G5": {
-   "file": "img/G5-delta-dunarii-si-litoralul.r4.jpg",
-   "src": "galerie-v3/patrat/05-delta-v1.jpg",
-   "hash": "33ecf7d67e41ca93",
-   "rev": 4
+   "file": "img/G5-delta-dunarii-si-litoralul.r5.jpg",
+   "src": "galerie-v3/patrat/05-delta-v2.jpg",
+   "hash": "d85768258c264279",
+   "rev": 5
   },
   "G6": {
    "file": "img/G6-material.r4.jpg",
@@ -32,34 +32,34 @@
    "rev": 4
   },
   "G7": {
-   "file": "img/G7-ambele-marimi.r5.jpg",
-   "src": "galerie-v3/patrat/09-marimi-v2.jpg",
-   "hash": "87370a903514d73b",
-   "rev": 5
+   "file": "img/G7-ambele-marimi.r6.jpg",
+   "src": "galerie-v3/patrat/09-marimi-v3.jpg",
+   "hash": "0bc8c0e6437b3fd1",
+   "rev": 6
   },
   "A1": {
-   "file": "img/A1-toate-judetele-si-relieful.r1.jpg",
-   "src": "galerie-v3/04-judete-v1.jpg",
-   "hash": "cda12681c45d9716",
-   "rev": 1
+   "file": "img/A1-04-judete.r2.jpg",
+   "src": "galerie-v3/04-judete-v2.jpg",
+   "hash": "45181fa3c6eeed4c",
+   "rev": 2
   },
   "A2": {
-   "file": "img/A2-delta-dunarii-si-litoralul.r1.jpg",
-   "src": "galerie-v3/05-delta-v1.jpg",
-   "hash": "bc2fc0a2a22df6ee",
-   "rev": 1
+   "file": "img/A2-05-delta.r2.jpg",
+   "src": "galerie-v3/05-delta-v2.jpg",
+   "hash": "3326adea57424c8c",
+   "rev": 2
   },
   "A3": {
-   "file": "img/A3-sala-de-clasa.r2.jpg",
-   "src": "galerie-v3/03-clasa-text.jpg",
-   "hash": "bd66abd91df7bb00",
-   "rev": 2
+   "file": "img/A3-03-clasa-text.r3.jpg",
+   "src": "galerie-v3/03-clasa-text-v2.jpg",
+   "hash": "cb5bc243c7cfc9eb",
+   "rev": 3
   },
   "A4": {
-   "file": "img/A4-birou.r2.jpg",
-   "src": "galerie-v3/10-birou-text.jpg",
-   "hash": "5f887fb7cc64c063",
-   "rev": 2
+   "file": "img/A4-10-birou-text.r3.jpg",
+   "src": "galerie-v3/10-birou-text-v2.jpg",
+   "hash": "845699e87b58c3d9",
+   "rev": 3
   },
   "A5": {
    "file": "img/A5-material.r1.jpg",
@@ -68,52 +68,52 @@
    "rev": 1
   },
   "A6": {
-   "file": "img/A6-ambele-marimi.r2.jpg",
-   "src": "galerie-v3/09-marimi-v2.jpg",
-   "hash": "f0a9ad131708c110",
-   "rev": 2
+   "file": "img/A6-09-marimi.r3.jpg",
+   "src": "galerie-v3/09-marimi-v3.jpg",
+   "hash": "849e16403853bf79",
+   "rev": 3
   },
   "A7": {
-   "file": "img/A7-cutia-cu-eticheta.r2.jpg",
-   "src": "galerie-v3/06-cutie-HRF110-v2.jpg",
-   "hash": "3117c55d2bffb548",
-   "rev": 2
+   "file": "img/A7-06-cutie-hrf110.r3.jpg",
+   "src": "galerie-v3/06-cutie-HRF110-v3.jpg",
+   "hash": "7ec13acdb5df961f",
+   "rev": 3
   },
   "A8": {
-   "file": "img/A8-montaj.r1.jpg",
-   "src": "galerie-v3/08-montaj-v1.jpg",
-   "hash": "a75b171284a5437d",
-   "rev": 1
+   "file": "img/A8-08-montaj.r2.jpg",
+   "src": "galerie-v3/08-montaj-v2.jpg",
+   "hash": "008dffdb761fc9cc",
+   "rev": 2
   },
   "G1-HRF110": {
-   "file": "img/G1-HRF110-imaginea-principala-cadou.r2.jpg",
-   "src": "galerie-v3/test-ab/01B-cadou-HRF110-v10.jpg",
-   "hash": "910c4ee16e95d9c0",
-   "rev": 2
+   "file": "img/G1-HRF110-imaginea-principala-cadou.r3.jpg",
+   "src": "galerie-v3/patrat/01B-cadou-HRF110-v13.jpg",
+   "hash": "95c0f94baae5c895",
+   "rev": 3
   },
   "G1-HRF150": {
-   "file": "img/G1-HRF150-imaginea-principala-cadou.r2.jpg",
-   "src": "galerie-v3/test-ab/01B-cadou-HRF150-v10.jpg",
-   "hash": "91a46319be69717c",
-   "rev": 2
+   "file": "img/G1-HRF150-imaginea-principala-cadou.r3.jpg",
+   "src": "galerie-v3/patrat/01B-cadou-HRF150-v13.jpg",
+   "hash": "a39e07f75b64aa64",
+   "rev": 3
   },
   "G8-HRF110": {
-   "file": "img/G8-HRF110-cutia-cu-eticheta.r4.jpg",
-   "src": "galerie-v3/patrat/06-cutie-HRF110-v2.jpg",
-   "hash": "d611b4ebcd742855",
-   "rev": 4
+   "file": "img/G8-HRF110-cutia-cu-eticheta.r5.jpg",
+   "src": "galerie-v3/patrat/06-cutie-HRF110-v3.jpg",
+   "hash": "feb2ed976cbf6ec1",
+   "rev": 5
   },
   "G8-HRF150": {
-   "file": "img/G8-HRF150-cutia-cu-eticheta.r4.jpg",
-   "src": "galerie-v3/patrat/06-cutie-HRF150-v2.jpg",
-   "hash": "2b70d87a32da80db",
-   "rev": 4
+   "file": "img/G8-HRF150-cutia-cu-eticheta.r5.jpg",
+   "src": "galerie-v3/patrat/06-cutie-HRF150-v3.jpg",
+   "hash": "c8b8aed9dc2d29e6",
+   "rev": 5
   },
   "G9": {
-   "file": "img/G9-montaj.r3.jpg",
-   "src": "galerie-v3/patrat/08-montaj-v1.jpg",
-   "hash": "6244488ab19134b0",
-   "rev": 3
+   "file": "img/G9-montaj.r4.jpg",
+   "src": "galerie-v3/patrat/08-montaj-v2.jpg",
+   "hash": "d63f8d9ec20afacb",
+   "rev": 4
   }
  },
  "_retired": {
