@@ -134,5 +134,18 @@
   ],
   "cover": "PTPD/img/G1-imaginea-principala-adolesce.r2.jpg",
   "updated": "09.12.2026"
+ },
+ "HVT": {
+  "name": "Poster cu 1400 km si 70 de Etape de Colorat",
+  "sizes": [
+   "110×70 cm",
+   "150×95 cm"
+  ],
+  "prices": [
+   149,
+   199
+  ],
+  "cover": "HVT/img/G1-HVT110-imaginea-principala-modelul-.r1.jpg",
+  "updated": "24.12.2026"
  }
 }

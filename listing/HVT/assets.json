@@ -1,0 +1,137 @@
+{
+ "_info": "slot -> published file; files are never overwritten",
+ "slots": {
+  "G1-HVT110": {
+   "file": "img/G1-HVT110-imaginea-principala-modelul-.r1.jpg",
+   "src": "galerie-v3/patrat/01-principala-v5-HVT110.jpg",
+   "hash": "347cb897438e912a",
+   "rev": 1
+  },
+  "G1-HVT150": {
+   "file": "img/G1-HVT150-imaginea-principala-modelul-.r1.jpg",
+   "src": "galerie-v3/patrat/01-principala-v5-HVT150.jpg",
+   "hash": "ef1084a48f566e30",
+   "rev": 1
+  },
+  "G2": {
+   "file": "img/G2-70-de-etape-de-colorat-lupa-.r1.jpg",
+   "src": "galerie-v3/patrat/04-etape-v3.jpg",
+   "hash": "6f85368e58c3e8ef",
+   "rev": 1
+  },
+  "G3-HVT110": {
+   "file": "img/G3-HVT110-la-intrare-langa-rucsac-holu.r1.jpg",
+   "src": "galerie-v3/patrat/10-hol-v2-text.jpg",
+   "hash": "d170cc6d7ccf4b5b",
+   "rev": 1
+  },
+  "G4-HVT150": {
+   "file": "img/G4-HVT150-la-intrare-langa-rucsac-la-s.r1.jpg",
+   "src": "galerie-v3/patrat/10-hol150-v2-text.jpg",
+   "hash": "6a9e24ed818afd3d",
+   "rev": 1
+  },
+  "G5-HVT110": {
+   "file": "img/G5-HVT110-lipesti-pozele-tale-pe-harta.r1.jpg",
+   "src": "galerie-v3/patrat/12-fotografii-v4-HVT110.jpg",
+   "hash": "d1a83b6f815166bf",
+   "rev": 1
+  },
+  "G5-HVT150": {
+   "file": "img/G5-HVT150-lipesti-pozele-tale-pe-harta.r1.jpg",
+   "src": "galerie-v3/patrat/12-fotografii-v4-HVT150.jpg",
+   "hash": "3a4aa83cafa58c67",
+   "rev": 1
+  },
+  "G6": {
+   "file": "img/G6-jurnalul-tau-pe-tinuturi-eta.r1.jpg",
+   "src": "galerie-v3/patrat/11-jurnal-v6.jpg",
+   "hash": "50d3af23ad41de1d",
+   "rev": 1
+  },
+  "G7": {
+   "file": "img/G7-profilul-traseului-si-10-obi.r1.jpg",
+   "src": "galerie-v3/patrat/13-profil-obiective-v4.jpg",
+   "hash": "574ab1840a4f4849",
+   "rev": 1
+  },
+  "G8": {
+   "file": "img/G8-doua-marimi-110-70-si-150-95.r1.jpg",
+   "src": "galerie-v3/patrat/09-marime-v4.jpg",
+   "hash": "7b6435667a85e8c8",
+   "rev": 1
+  },
+  "G9": {
+   "file": "img/G9-material-rezistent-nu-hartie.r1.jpg",
+   "src": "galerie-v3/patrat/07-material-v1.jpg",
+   "hash": "e16c0f282b50bd52",
+   "rev": 1
+  },
+  "G10-HVT110": {
+   "file": "img/G10-HVT110-livrata-rulata-in-cutie-cu-e.r1.jpg",
+   "src": "galerie-v3/patrat/06-cutie-HVT110-v3.jpg",
+   "hash": "34219b5514458a7d",
+   "rev": 1
+  },
+  "G10-HVT150": {
+   "file": "img/G10-HVT150-livrata-rulata-in-cutie-cu-e.r1.jpg",
+   "src": "galerie-v3/patrat/06-cutie-HVT150-v3.jpg",
+   "hash": "0f69296109de1aaf",
+   "rev": 1
+  },
+  "G11": {
+   "file": "img/G11-se-monteaza-cum-vrei.r1.jpg",
+   "src": "galerie-v3/patrat/08-montaj-v4.jpg",
+   "hash": "91ea052e691f0d9b",
+   "rev": 1
+  },
+  "A1": {
+   "file": "img/A1-hvt110.r1.jpg",
+   "src": "referinte/HVT110-v2.3-web.jpg",
+   "hash": "da95207a6fdf59b1",
+   "rev": 1
+  },
+  "A2": {
+   "file": "img/A2-04-etape.r1.jpg",
+   "src": "galerie-v3/04-etape-v3.jpg",
+   "hash": "6f6ea55c329f21bc",
+   "rev": 1
+  },
+  "A3": {
+   "file": "img/A3-11-jurnal.r1.jpg",
+   "src": "galerie-v3/11-jurnal-v6.jpg",
+   "hash": "a392dba0424d0294",
+   "rev": 1
+  },
+  "A4": {
+   "file": "img/A4-12-fotografii.r1.jpg",
+   "src": "galerie-v3/12-fotografii-v4-HVT110.jpg",
+   "hash": "e0243da2cb7b682e",
+   "rev": 1
+  },
+  "A5": {
+   "file": "img/A5-13-profil-obiective.r1.jpg",
+   "src": "galerie-v3/13-profil-obiective-v4.jpg",
+   "hash": "efaf28bebe6e779a",
+   "rev": 1
+  },
+  "A6": {
+   "file": "img/A6-10-hol.r1.jpg",
+   "src": "galerie-v3/10-hol-v2-text.jpg",
+   "hash": "520949430f4aff5d",
+   "rev": 1
+  },
+  "A7": {
+   "file": "img/A7-07-material.r1.jpg",
+   "src": "galerie-v3/07-material-v1.jpg",
+   "hash": "b1f57ea85d32a42e",
+   "rev": 1
+  },
+  "A8": {
+   "file": "img/A8-08-montaj.r1.jpg",
+   "src": "galerie-v3/08-montaj-v4.jpg",
+   "hash": "41bf229e768c23b3",
+   "rev": 1
+  }
+ }
+}
