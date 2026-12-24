@@ -2,16 +2,16 @@
  "_info": "slot -> published file; files are never overwritten",
  "slots": {
   "G1-HVT110": {
-   "file": "img/G1-HVT110-imaginea-principala-modelul-.r1.jpg",
-   "src": "galerie-v3/patrat/01-principala-v5-HVT110.jpg",
-   "hash": "347cb897438e912a",
-   "rev": 1
+   "file": "img/G1-HVT110-imaginea-principala-fara-bul.r2.jpg",
+   "src": "galerie-v3/patrat/01-principala-v6-HVT110.jpg",
+   "hash": "0e2ede9e82adff35",
+   "rev": 2
   },
   "G1-HVT150": {
-   "file": "img/G1-HVT150-imaginea-principala-modelul-.r1.jpg",
-   "src": "galerie-v3/patrat/01-principala-v5-HVT150.jpg",
-   "hash": "ef1084a48f566e30",
-   "rev": 1
+   "file": "img/G1-HVT150-imaginea-principala-fara-bul.r2.jpg",
+   "src": "galerie-v3/patrat/01-principala-v6-HVT150.jpg",
+   "hash": "e95f8cbfd8d1f081",
+   "rev": 2
   },
   "G2": {
    "file": "img/G2-70-de-etape-de-colorat-lupa-.r1.jpg",
