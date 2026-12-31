@@ -138,14 +138,12 @@
  "HVT": {
   "name": "Poster cu 1400 km si 70 de Etape de Colorat",
   "sizes": [
-   "110×70 cm",
-   "150×95 cm"
+   "110×70 cm"
   ],
   "prices": [
-   149,
-   199
+   149
   ],
-  "cover": "HVT/img/G1-HVT110-imaginea-principala-fara-bul.r2.jpg",
-  "updated": "25.12.2026"
+  "cover": "HVT/img/G1-imaginea-principala-fara-bul.r1.jpg",
+  "updated": "31.12.2026"
  }
 }
